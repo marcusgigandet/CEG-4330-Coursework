@@ -42,6 +42,7 @@ api/
 *.cache
 *.log
 .venv/
+__pycache__/
 
 # --- Vcpkg ---
 vcpkg_installed/

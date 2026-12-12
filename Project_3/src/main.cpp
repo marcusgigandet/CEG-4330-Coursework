@@ -10,7 +10,6 @@ constexpr uint8_t LED_PIN{2};
 constexpr uint32_t START_BIT_DURATION_MS{13'500};
 constexpr uint32_t ZERO_TRANSMITTED_DURATION_MS{1'125};
 constexpr uint32_t ONE_TRANSMITTED_DURATION_MS{2'250};
-constexpr uint32_t BUTTON_HELD_DURATION_MS{11'250}; // Unused for this project
 
 // Error margin for timings
 constexpr uint8_t ERROR_MARGIN_PERCENT{10};
